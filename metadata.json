@@ -1,0 +1,6 @@
+{
+  "name": "OmniDoc - PDF & Image SaaS",
+  "description": "Modern SaaS platform for PDF and image tools including Merge, Split, Compress, Convert, OCR, billing, authentication, and full admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
